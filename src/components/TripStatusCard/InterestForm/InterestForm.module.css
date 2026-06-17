@@ -1,0 +1,105 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e6e5e0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #4a4944;
+}
+
+.input {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #d8d6cd;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  font-family: inherit;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #8a5a42;
+  box-shadow: 0 0 0 3px rgba(138, 90, 66, 0.12);
+}
+
+.input:disabled {
+  background: #f1f0ec;
+  color: #9a988f;
+}
+
+.fieldError {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9a4636;
+}
+
+.submitButton {
+  align-self: flex-start;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #8a5a42;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #774a35;
+}
+
+.submitButton:disabled {
+  background: #c2ab9e;
+  cursor: default;
+}
+
+.failure {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.submitError {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #9a4636;
+}
+
+.secondaryButton {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #cfae9a;
+  background: transparent;
+  color: #8a5a42;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background: #f3ede9;
+}
+
+.success {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #eef2ec;
+  color: #3c5a3a;
+  font-size: 0.95rem;
+}

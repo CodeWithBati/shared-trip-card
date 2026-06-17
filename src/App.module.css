@@ -1,0 +1,36 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 3rem 1.25rem;
+  background: #f2f1ec;
+}
+
+.devBar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+}
+
+.devLabel {
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.devBar a {
+  color: #6b6a63;
+  text-decoration: none;
+  border-bottom: 1px dotted #b6b4ab;
+}
+
+.devBar a:hover {
+  color: #1a1a1a;
+}

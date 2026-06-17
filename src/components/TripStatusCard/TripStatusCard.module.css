@@ -1,0 +1,179 @@
+.card {
+  background: #f9f9f7;
+  border: 1px solid #e6e5e0;
+  border-radius: 12px;
+  padding: 1.75rem;
+  max-width: 26rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---- Loaded body ---- */
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.route {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #1a1a1a;
+}
+
+.badge {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: #eceae3;
+  color: #6b6a63;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.date {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #6b6a63;
+}
+
+.spaces {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.members {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.chip {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: #efeee9;
+  border: 1px solid #e2e0d8;
+  font-size: 0.8rem;
+  color: #4a4944;
+}
+
+/* ---- Success (rendered by the parent after onSuccess) ---- */
+
+.success {
+  margin: 1.25rem 0 0;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #eef2ec;
+  color: #3c5a3a;
+  font-size: 0.95rem;
+}
+
+/* ---- Full ---- */
+
+.fullMessage {
+  margin: 1.25rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e6e5e0;
+  font-size: 0.95rem;
+  color: #6b6a63;
+}
+
+/* ---- Error ---- */
+
+.errorState {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.errorMessage {
+  margin: 0;
+  font-size: 1rem;
+  color: #9a4636; /* subdued red — message only, not the whole card */
+}
+
+/* ---- Buttons shared across states ---- */
+
+.secondaryButton {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #cfae9a;
+  background: transparent;
+  color: #8a5a42;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background: #f3ede9;
+}
+
+/* ---- Loading skeleton ---- */
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.loadingLine,
+.loadingLineWide,
+.loadingLineShort {
+  height: 0.85rem;
+  border-radius: 6px;
+  background: #e6e5e0;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.loadingLineWide {
+  width: 70%;
+  height: 1.4rem;
+}
+
+.loadingLine {
+  width: 100%;
+}
+
+.loadingLineShort {
+  width: 45%;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
